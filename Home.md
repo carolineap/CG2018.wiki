@@ -10,4 +10,5 @@ Para o projeto, estão sendo utilizados:
 * Conceitos de WebGL
 
 Andamento do Projeto:
+(Utilize o menu lateral ou as opções abaixo)
 * Fase 1: <https://github.com/carolineap/CG2018/wiki/Fase-1>
