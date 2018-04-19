@@ -9,3 +9,5 @@ Para o projeto, estão sendo utilizados:
 * JavaScript
 * Conceitos de WebGL
 
+Andamento do Projeto:
+* Fase 1: <https://github.com/carolineap/CG2018/wiki/Fase-1>
