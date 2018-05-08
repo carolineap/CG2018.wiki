@@ -37,3 +37,16 @@ Nesta matriz:
 O **θ** usado nas funções _sen()_ e _cos()_ das matrizes representa o ângulo utilizado para a rotação.
 
 ***
+
+Dada a base acima, tais transformações devem ser aplicadas nos objetos utilizados na fase 2 do projeto.
+
+Para isso, em cada "_vertex shader_"  (linhas 72-193) foram implementadas as matrizes de transformação com diferentes valores para cada objeto. Em seguida, é necessário formar uma matriz resultando multiplicando cada uma das matrizes de transformação na ordem em que serão aplicadas.
+
+Por fim, basta incluir a matriz de transformação nas matrizes que compõem o componente _gl_position_ para que a transformação e posicionamento dos vértices sejam efetuadas corretamente.
+
+## Extras
+* O efeito com os botões de escala (anteriormente, aplicados em Porg) estão aplicados na Death Star
+* Criada uma _Range Bar_ para definir a escala do objeto Vader
+
+**Obs.:** ambos extras utilizam a biblioteca Three.js como apoio junto a conteúdos fornecidos por HTML (botões e barras)
+
