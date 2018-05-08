@@ -6,5 +6,5 @@ A transformação nada mais é do que a aplicação de uma função nos vértice
 
     * Translação
     É a movimentação dos vértices de um objeto pelos eixos das coordenadas. Para cada vértice, aplica-se a seguinte matriz de transformação:
-    ![](http://slideplayer.com.br/slide/377110/)
-
+    ![socorro](http://adessowiki.fee.unicamp.br/media/_xsb/courseIA369O1S2011/dan_6b/EQIMAGE70707_001.png)
+    AAa
