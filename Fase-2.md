@@ -20,10 +20,20 @@ Nesta matriz:
 
 ***
 
+* Escala: aplica efeitos de escala nos vértices utilizando cada eixo. A matriz é a seguinte:
+
+![escala](http://www.c-jump.com/bcc/common/Talk3/Math/Matrices/const_images/applying_scaling.png)
+
+Nesta matriz:
+   * _sx_ é o escalar no eixo x
+   * _sy_ é o escalar no eixo y
+   * _sz_ é o escalar no eixo z
+***
+
 * Rotação: é a rotação dos vértices de um objeto em torno de um dos eixos do sistema de coordenadas usado. Neste caso, há uma matriz para cada um dos eixos:
 
  ![rotacao](http://adessowiki.fee.unicamp.br/media/_xsb/courseIA369O1S2011/dan_6b/EQIMAGE70707_001.png)
 
-O Theta usado nas funções sen e cos das matrizes representa o ângulo utilizado para a rotação.
+O **θ** usado nas funções _sen()_ e _cos()_ das matrizes representa o ângulo utilizado para a rotação.
 
 ***
