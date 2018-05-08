@@ -2,9 +2,28 @@
 
 Para esta fase, foram requisitados carregamento de dois objetos e aplicação de transformações nos mesmos (uma para cada objeto) e que a construção das matrizes fosse realizada na CPU. Os dois novos objetos encontram-se na pasta OBJ ("vader.obj" e "deathstar-.obj").
 
-A transformação nada mais é do que a aplicação de uma função nos vértices de um objeto. Desta forma, serão abordadas três formas de transformação:
+A transformação nada mais é do que a aplicação de uma matriz de transformação nos vértices de um objeto. Para cada vértice v, a posição v¹ após a transformação é dada por:  **v¹ = v * T**, em que _T_ é a matriz de transformação.
+**Obs.:** Utiliza-se a visualização em três dimensões.
 
- * Translação
- É a movimentação dos vértices de um objeto pelos eixos das coordenadas. Para cada vértice, aplica-se a seguinte matriz de transformação:
- ![socorro](http://adessowiki.fee.unicamp.br/media/_xsb/courseIA369O1S2011/dan_6b/EQIMAGE70707_001.png)
-    AAa
+Desta forma, serão abordadas três formas de transformação:
+
+***
+
+* Translação: é a movimentação dos vértices de um objeto pelos eixos sistema de coordenadas usado. A matriz é a seguinte:
+
+ ![translacao](https://1.bp.blogspot.com/-WkOquqawWZM/VGPf8WdGd7I/AAAAAAAAACo/uO3gVYDuJKQ/s1600/Matriz%2Bde%2Btransla%C3%A7%C3%A3o.png)
+
+Nesta matriz:
+   * _dx_ é o escalar de movimento no eixo x
+   * _dy_ é o escalar de movimento no eixo y
+   * _dz_ é o escalar de movimento no eixo z
+
+***
+
+* Rotação: é a rotação dos vértices de um objeto em torno de um dos eixos do sistema de coordenadas usado. Neste caso, há uma matriz para cada um dos eixos:
+
+ ![rotacao](http://adessowiki.fee.unicamp.br/media/_xsb/courseIA369O1S2011/dan_6b/EQIMAGE70707_001.png)
+
+O Theta usado nas funções sen e cos das matrizes representa o ângulo utilizado para a rotação.
+
+***
