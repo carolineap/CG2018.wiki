@@ -1,6 +1,7 @@
 # Visualização de Objeto e utilização de Shaders
 
 O código "load.html" presente na aba "<> Code" utiliza HTML e CSS para estilizar uma página que possa ser visualizada em navegadores WEB.
+
 **Atualização (08/05/2018):** Cada fase possui sua própria pasta, portanto o "load.html" referente a esta fase se encontra na pasta Fase 1.
 
 Para facilitar, o código apresenta comentários explicando passos da criação da cena para visualização.
