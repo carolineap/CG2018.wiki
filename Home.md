@@ -1,7 +1,7 @@
 # Bem-vindo ao Projeto de CG2018
 ## Alunos: Bruno Morii - Caroline Aparecida - Sayuri Matsumoto
 
-O seguinte projeto encontra-se em construção e em sua fase inicial. Por enquanto, teremos apenas a página home para instruções básicas.
+O seguinte projeto destina-se ao aprendizado de conceitos da Computação Gráfica.
 
 Para o projeto, estão sendo utilizados:
 * Biblioteca Three.js (Disponível em: <https://threejs.org/>)
