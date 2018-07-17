@@ -1,1 +1,1 @@
-O Grupo: Bruno, Carol e Sayuri.
+Crédito ao Grupo: Bruno, Carol e Sayuri.
