@@ -13,3 +13,4 @@ Andamento do Projeto:
 (Utilize o menu lateral ou as opções abaixo)
 * Fase 1: <https://github.com/carolineap/CG2018/wiki/Fase-1>
 * Fase 2: <https://github.com/carolineap/CG2018/wiki/Fase-2>
+* Fase 3: <https://github.com/carolineap/CG2018/wiki/Fase-3>
