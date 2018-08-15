@@ -32,3 +32,20 @@ Além disso, uma das texturas deveria ser aplicada em um objeto simples, assim, 
 O objeto articulado é o Stormtrooper e ele faz movimentos de dança enquanto posicionado sobre o planeta, ambos adicionados nessa fase do projeto.
 
 ***
+
+**Sobre interação com usuário**
+As interações são feitas via teclado e mudam cenário (reposicionando a câmera).
+
+Há dois cenários possíveis e pode-se trocar utilizando a barra de espaço:
+* Todo cenário - Visualização de todos objetos
+* Foco no planeta com Stormtroopers em cima
+
+Para o primeiro cenário, é possível trocar o foco da câmera apertando:
+* Botão "1" - A câmera foca e movê-se com a Nave Falcon
+* Botão "2" - A Câmera foca na Estrela da Morte
+
+Ambas funções de foco funcionam também no segundo cenário, pode-se considerar um atalho.
+
+***
+
+Por fim, nesta fase final tentou-se manter os conhecimentos já aplicados juntos aos novos de forma a criar um cenário em que têm-se a Estrela da Morte em rotação no seu próprio eixo, com o Darth Vader em cima enquanto a Nave Falcon com R2D2 fazem um caminho passando pela Estrela, tudo isso acontecendo próximo a um planeta em que 2 Stormroopers estão dançando.
