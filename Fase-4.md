@@ -9,4 +9,26 @@ A Fase final consiste em reunir os conceitos aprendidos nas fase anteriores mais
 * Duas posições distintas de câmera
 * Interações com usuário
 * Objeto Articulado
-* Documentação
+* Documentação (Esta Wiki)
+
+Sendo os requisitos necessários os explicitados acima, parte foi implementada e já documentada nos artigos das fases anteriores (Podem ser acessadas pelo menu lateral). Sendo estes: Carregamento de objetos (Todas as fases), Curva de Bézier (Fase 3), Iluminação por Phong (Fase 3), Posições distintas da câmera (Todas as fases).
+
+***
+
+**Sobre o que já estava implementado**
+
+* Para o carregamento de objetos, além dos já implementados em fases anteriores, na fase final foram adicionados os objetos Stormtrooper (Objeto .dae localizado na pasta raiz) e uma esfera (objeto simples vindo de Three.js) que representará um planeta e terá textura;
+* As curvas de bézier foram ajustadas para que a Nave Falcon e o R2D2 movimentem-se em conjunto;
+* Posições de Câmera novas e ajustadas para funcionar com interações.
+
+***
+
+**Sobre as novas implementações**
+As movimentações requisitadas foram feitas utilizando a curva de bézier e dois objetos.
+
+As texturas foram utilizadas como requisitado. Desde fases anteriores, têm-se objetos com as texturas já aplicadas dada sua composição. Por exemplo, o objeto Stormtrooper têm a própria textura (em dois formatos: png e jpg).
+Além disso, uma das texturas deveria ser aplicada em um objeto simples, assim, o objeto semelhante a esfera (Collada - Three.js) recebeu como textura o map.jpg da pasta OBJ, para que se assemelhe a um planeta.
+
+O objeto articulado é o Stormtrooper e ele faz movimentos de dança enquanto posicionado sobre o planeta, ambos adicionados nessa fase do projeto.
+
+***
