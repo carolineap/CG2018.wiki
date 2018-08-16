@@ -1,0 +1,5 @@
+Neste projeto a grupo foi capaz de aprender um novo mecanismo dentre as linguagens de programação que permite a aplicação de conhecimentos aprendidos na disciplina de Computação Gráfica e verificar as diversas linguagens e bibliotecas disponíveis e o que cada uma destas é capaz de prover.
+
+As principais dificuldades foram o conflito de tempo com outras disciplinas e compreensão da aplicação da teoria com as possíveis linguagens a serem utilizadas, o que exigiu muito de aprendizado próprio do grupo nas linguagens escolhidas como WebGL e JavaScript em conjunto da biblioteca Three.js. É importante dizer que o conhecimento de HTML, CSS e JavaScript vindos da disciplina de Desenvolvimento WEB foram muito úteis.
+
+Por fim, é possível dizer que o seguinte projeto serviu de complemento ao que foi lecionado em sala de aula, já que envolve tanto implementação quanto teoria e não apenas uma das duas. Além disso, apresentou uma nova vertente da computação diferente das anteriormente vistas pelos integrantes deste grupo.
