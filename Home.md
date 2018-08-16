@@ -12,11 +12,11 @@ Para o projeto, estão sendo utilizados:
 * Conceitos de WebGL
 
 Cada fase possui sua devida página de apresentação explicando seus requisitos, abordagem e implementação:
-* Fase 1: <https://github.com/carolineap/CG2018/wiki/2.-Fase-1>
-* Fase 2: <https://github.com/carolineap/CG2018/wiki/3.-Fase-2>
-* Fase 3: <https://github.com/carolineap/CG2018/wiki/4.-Fase-3>
-* Fase 4: <https://github.com/carolineap/CG2018/wiki/5.-Fase-4>
+* Fase 1: <https://github.com/carolineap/CG2018/wiki/1.-Fase-1>
+* Fase 2: <https://github.com/carolineap/CG2018/wiki/2.-Fase-2>
+* Fase 3: <https://github.com/carolineap/CG2018/wiki/3.-Fase-3>
+* Fase 4: <https://github.com/carolineap/CG2018/wiki/4.-Fase-4>
 
 Há também uma página para conclusão e referências bibliográficas:
-* Conclusão: <https://github.com/carolineap/CG2018/wiki/6.-Conclus%C3%A3o>
-* Referências: <https://github.com/carolineap/CG2018/wiki/7.-Refer%C3%AAncias>
+* Conclusão: <https://github.com/carolineap/CG2018/wiki/5.-Conclus%C3%A3o>
+* Referências: <https://github.com/carolineap/CG2018/wiki/6.-Refer%C3%AAncias>
